@@ -10,6 +10,8 @@ class Customer(BaseModel):
     class Meta:
         abstract = True
 
+    
+
 
 class IndividualCustomer(Customer):
     first_name = models.CharField(max_length=150)
